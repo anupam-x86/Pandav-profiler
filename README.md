@@ -1,4 +1,4 @@
-# Data Profiler — <your team name>
+# Data Profiler — Pandav
 
 A notebook that profiles any CSV file using only pandas, numpy and matplotlib.
 
@@ -20,10 +20,10 @@ Then use **Kernel → Restart & Run All**. To profile another file, change `CSV_
 
 ## Features
 
-- [ ] F1 Overview
-- [ ] F2 Missing values
-- [ ] F3 Numeric statistics
-- [ ] F4 Histograms
-- [ ] F5 Categorical summary
-- [ ] F6 Alerts
+- [x] F1 Overview
+- [x] F2 Missing values
+- [x] F3 Numeric statistics
+- [x] F4 Histograms
+- [x] F5 Categorical summary
+- [x] F6 Alerts
 - [ ] F7 Key findings
